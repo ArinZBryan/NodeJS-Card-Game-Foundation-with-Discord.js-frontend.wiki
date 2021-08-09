@@ -1,7 +1,7 @@
 # Required Files
 
 ### Card image files
-All card graphics should be in *.png format with a suggested size of around 100x100px. They should be placed in src_imgs
+All card graphics should be in *.png format with a suggested size of around 150x200px. They should be placed in src_imgs
 
 ### Backgrounds
 Backgrounds should be in *.png format with a size of 1920x1080px. They also need to be placed in src_imgs. Two may be supplied, named differently, One, of the two should be named ‘Background.png’, and will be used as the background. The other should be ‘Player_Background.png’, and is used for the background displayed to individual players.
